@@ -7,24 +7,27 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+TODO: King of the Underworld Dungeon
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+TODO: The King of the Underworld’s lair has been located in a dungeon nearby. 
+You must traverse the dungeon finding useful items along the way, to reach the King of the Underworld and cleanse the world of their darkness. 
+Some rooms will have tools like the legendary sword or shield. 
+There are also items like enchantment orbs for holy enchantments, resistance enchantments, and strength enchantments. 
+In order to enter the King’s lair one must find and obtain the key to his throne room.
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
+1. TODO: Dungeon Entrance 
+2. TODO: Sewers (holy enchant)
+3. TODO: Sewer reward room (sword)
+4. TODO: District of Dispair (resistance enchant)
+5. TODO: District reward room (shield)
+6. TODO: Abyss (strength enchant)
+7. TODO: Abyss reward room (Throne room key)
 8. TODO: Villain room
 
 Add more rooms if your design needs them.
@@ -34,19 +37,19 @@ Add more rooms if your design needs them.
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. TODO: Holy Enchantment Orb
+2. TODO: Resistance Enchantment Orb
+3. TODO: Strength Enchantment Orb
+4. TODO: Sword
+5. TODO: Shield
+6. TODO: Throne Room Key
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+TODO: King of the Underworld that plagues the lands by causing mass destruction for his idea of a "perfect" world
 
 ## Storyboard and Map Check
 
