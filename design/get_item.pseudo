@@ -12,19 +12,40 @@ START get_item
     # TODO 1: Identify the information the get-item process needs.
     # Consider the current room, item in that room, and player's inventory.
 
+CREATE list of items
+CREATE empty list of user's items
+
     # TODO 2: Prompt for and receive the player's get-item command.
+
+    DISPLAY Item found and prompt user to claim
 
     # TODO 3: Validate whether the requested item is available in the current
     # room. Show the decision clearly.
 
+    IF user list[x] != list of items[x]
+    INPUT prompt user to claim item
+
     # TODO 4: Describe what happens when the item request is valid.
     # Include the inventory update and player output.
+
+IF user input == yes
+    ADD item to user item list
+    DISPLAY Item claimed
 
     # TODO 5: Describe what happens when the item request is invalid.
     # Include the output the player should receive.
 
+IF user input != yes
+    Player is prompted to move to a different room
+
     # TODO 6: Show how the process returns to or continues the larger gameplay
     # loop after the command is handled.
+
+IF player location is Abyss reward room and user's item == list of items
+    Enter final location
+
+IF player location is Abyss reward room and user's item != list of items
+    Player may go back and claim remaining items
 
 END get_item
 
