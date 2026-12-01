@@ -7,19 +7,114 @@
 # Write pseudocode, not Python code. Use clear indentation and course-appropriate
 # keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
+# TODO 1: 
+
+DISPLAY Player enters the Dungeon and moves West to enter next room
+DISPLAY Player enters Sewers and obtains the holy enchant
+Update global item count variable
+
 
 # TODO 2: Prompt for and receive the player's movement command.
+
+DISPLAY East to go back or South for next room
+INPUT East or South
 
 # TODO 3: Validate whether the requested movement is possible from the
 # current room. Show the decision clearly.
 
+IF East or South  
+  Update current room variable
+  INPUT prompt user for next movement
+
 # TODO 4: Describe what happens when the movement command is valid.
 # Include the room update and player output.
+
+IF player input is South 
+  DISPLAY current room variable
+  the player will enter the reward room
+IF player input is East 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
 
 # TODO 5: Describe what happens when the movement command is invalid.
 # Include the output the player should receive.
 
+IF player input is invalid 
+  DISPLAY Game Over!
+
 # TODO 6: Show how movement fits into repeated gameplay.
+
+DISPLAY North to go back or East for next room
+INPUT North or East
+
+IF North or East  
+  Update current room variable
+  INPUT prompt user for next movement
+
+IF player input is East 
+  DISPLAY current room variable
+  the player will enter the District of Dispair
+IF player input is North 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
+DISPLAY West to go back or South for next room
+INPUT West or South
+
+IF West or South  
+  Update current room variable
+  INPUT prompt user for next movement
+
+IF player input is South 
+  DISPLAY current room variable
+  the player will enter the reward room
+IF player input is West 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
+DISPLAY North to go back or East for next room
+INPUT North or East
+
+IF North or East  
+  Update current room variable
+  INPUT prompt user for next movement
+
+IF player input is East 
+  DISPLAY current room variable
+  the player will enter the Abyss
+IF player input is North 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
+DISPLAY East to go back or West for next room
+INPUT East or West
+
+IF East or West  
+  Update current room variable
+  INPUT prompt user for next movement
+
+IF player input is West 
+  DISPLAY current room variable
+  the player will enter the reward room
+IF player input is East 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
+DISPLAY East to go back or West for next room
+INPUT East or West
+
+IF East or West  
+  Update current room variable
+  INPUT prompt user for next movement
+
+IF player input is West 
+  DISPLAY current room variable
+  the player will enter the Throne Room 
+IF player input is East 
+  DISPLAY current room variable
+  the player will go back to the previous room
+
 # The final game continues accepting commands until a required ending occurs.
+
+ENDING
