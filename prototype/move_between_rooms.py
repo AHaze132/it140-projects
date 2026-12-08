@@ -9,7 +9,7 @@ rooms = {
 }
 
 
-def movebetweenrooms(player, direction):    #Player movement
+def movement(player, direction):    #Player movement
     current_room = player
 
     if direction in rooms[current_room]:    #Check if a room is in direction input
@@ -47,7 +47,7 @@ def main():
         action, arg = move.split(" ", 1)
 
         if action.lower() == "go":
-            current_room = movebetweenrooms(current_room, arg.lower())
+            current_room = movement(current_room, arg.lower())
         else:
             print("Invalid input!")
 
